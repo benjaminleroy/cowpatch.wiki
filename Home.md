@@ -1,3 +1,11 @@
+*Note*
+
+The following is related to early thoughts on package development. Please see the official package documentation for support.
+
+-----
+
+
+
 I'm guessing this will just be a place to put ideas and discuss things ~ Ben
 
 
